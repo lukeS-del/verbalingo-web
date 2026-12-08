@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta name="theme-color" content="#3A5A7A">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Узбекская лексика на латинице для русскоязычных: интервальное повторение, слово вводится в предложение, с падежами и формами.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Verbalingo Oʻzbekcha">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Verbalingo Oʻzbekcha — тренажёр узбекских слов</title>
+  <link rel="manifest" href="manifest-uz.json">
+
+  <!--
+    Заставка на время холодной загрузки.
+
+    До первого кадра Flutter уходит около пяти мегабайт: сам `main.dart.js`,
+    CanvasKit и колода. Всё это время страница была белой — и белая страница
+    читается не как «грузится», а как «сломалось», потому что ничем от
+    сломанной не отличается.
+
+    Инлайном, и в `<head>`: это единственное, что должно нарисоваться до
+    единственного запроса, который здесь есть. Отдельный CSS-файл был бы ещё
+    одним походом на сервер именно в тот момент, ради которого всё и затеяно.
+
+    Цвета — те же, что у темы приложения (`ColorScheme.fromSeed` от
+    `0xFF3A5A7A`): фон светлой темы `#F8F9FF`, тёмной `#101418`. Совпадение не
+    косметическое — оно и делает подмену заставки первым кадром невидимой.
+    Если поменяется тема, поменять и здесь: сверить нечем, кроме глаза.
+
+    Снимает заставку сам Flutter, из `hideSplash()`, — по первому кадру, а не
+    по таймеру. Таймер либо снимает её раньше, чем есть что показать, и
+    возвращает белый экран, либо держит поверх готового приложения.
+  -->
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body { background: #F8F9FF; }
+    #splash {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: #3A5A7A;
+      /* Убирается вместе с элементом; переход в первый кадр Flutter не должен
+         читаться как мигание. */
+      transition: opacity 180ms ease-out;
+    }
+    #splash.gone { opacity: 0; }
+    #splash-name {
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: 0.4px;
+    }
+    #splash-ring {
+      width: 34px;
+      height: 34px;
+      border: 3px solid rgba(58, 90, 122, 0.22);
+      border-top-color: #3A5A7A;
+      border-radius: 50%;
+      animation: splash-spin 900ms linear infinite;
+    }
+    @keyframes splash-spin { to { transform: rotate(360deg); } }
+    /* Уважая системную настройку: заставка в белом перед тёмным приложением
+       — это вспышка в лицо тому, кто открыл его ночью. */
+    @media (prefers-color-scheme: dark) {
+      body { background: #101418; }
+      #splash { color: #A9C7E8; }
+      #splash-ring {
+        border-color: rgba(169, 199, 232, 0.22);
+        border-top-color: #A9C7E8;
+      }
+    }
+    /* Кому анимация мешает — кольцо остаётся, но стоит. */
+    @media (prefers-reduced-motion: reduce) {
+      #splash-ring { animation: none; }
+      #splash { transition: none; }
+    }
+  </style>
+
+  <link rel="canonical" href="https://app.verbalingo.uk/uz/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Verbalingo">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://app.verbalingo.uk/uz/">
+  <meta property="og:title" content="Verbalingo Oʻzbekcha — тренажёр узбекских слов">
+  <meta property="og:description" content="Узбекская лексика на латинице для русскоязычных: интервальное повторение, слово вводится в предложение, с падежами и формами.">
+  <meta property="og:image" content="https://app.verbalingo.uk/icons/Icon-512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Verbalingo Oʻzbekcha">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Verbalingo Oʻzbekcha — тренажёр узбекских слов">
+  <meta name="twitter:description" content="Узбекская лексика на латинице для русскоязычных: интервальное повторение, слово вводится в предложение, с падежами и формами.">
+  <meta name="twitter:image" content="https://app.verbalingo.uk/icons/Icon-512.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Verbalingo Oʻzbekcha",
+  "url": "https://app.verbalingo.uk/uz/",
+  "description": "Узбекская лексика на латинице для русскоязычных: интервальное повторение, слово вводится в предложение, с падежами и формами.",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Web",
+  "inLanguage": "ru"
+}
+  </script>
+</head>
+<body>
+  <div id="splash" role="status" aria-live="polite">
+    <div id="splash-ring"></div>
+    <div id="splash-name">Verbalingo Oʻzbekcha</div>
+  </div>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <!--
+    Установка на экран как приложения.
+
+    Браузер предлагает её событием `beforeinstallprompt`, один раз и почти
+    сразу после загрузки — раньше, чем загрузится Flutter. Поэтому ловится
+    оно здесь, а приложение спрашивает у страницы: `vbInstallState()` и
+    `vbInstallPrompt()` (lib/data/app_install_web.dart).
+
+    С адресом `?install=1` — так сюда приходят с кнопки «Установить
+    приложение» на verbalingo.uk — внизу появляется полоска с той же кнопкой.
+    Сам сайт verbalingo.uk установить это приложение не может: браузер
+    ставит только ту страницу, на которой находится.
+  -->
+  <style>
+    #vb-install {
+      position: fixed; left: 12px; right: 12px; bottom: 88px; z-index: 1000;
+      max-width: 520px; margin: 0 auto; padding: 14px 16px;
+      display: flex; align-items: center; gap: 12px;
+      background: #3A5A7A; color: #F4F1EA; border-radius: 14px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.28);
+      font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    #vb-install p { margin: 0; flex: 1; }
+    #vb-install button {
+      font: inherit; border: 0; border-radius: 10px; cursor: pointer;
+      padding: 9px 14px; flex: none;
+    }
+    #vb-install .go { background: #F4F1EA; color: #2B4560; font-weight: 600; }
+    #vb-install .no { background: transparent; color: inherit; padding: 9px 6px; }
+  </style>
+  <script>
+    (function () {
+      var offer = null, installed = false, bar = null;
+      var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      function standalone() {
+        return installed || navigator.standalone === true ||
+          window.matchMedia('(display-mode: standalone)').matches;
+      }
+      window.vbInstallState = function () {
+        if (standalone()) return 'installed';
+        if (offer) return 'ready';
+        return ios ? 'ios' : 'manual';
+      };
+      window.vbInstallPrompt = function () {
+        if (!offer) return Promise.resolve(false);
+        var asked = offer;
+        offer = null;
+        asked.prompt();
+        return asked.userChoice.then(function (choice) {
+          draw();
+          return choice.outcome === 'accepted';
+        });
+      };
+      function close() { if (bar) { bar.remove(); bar = null; } }
+      function draw() {
+        if (!bar) return;
+        var state = window.vbInstallState();
+        if (state === 'installed') { close(); return; }
+        var text = bar.querySelector('p'), go = bar.querySelector('.go');
+        if (state === 'ready') {
+          text.textContent = 'Установить Verbalingo как приложение?';
+          go.hidden = false;
+        } else {
+          text.textContent = state === 'ios'
+            ? 'Чтобы установить: «Поделиться», затем «На экран „Домой“».'
+            : 'Чтобы установить: меню браузера → «Установить приложение» ' +
+              'или «Добавить на главный экран».';
+          go.hidden = true;
+        }
+      }
+      window.addEventListener('beforeinstallprompt', function (event) {
+        event.preventDefault();
+        offer = event;
+        draw();
+      });
+      window.addEventListener('appinstalled', function () {
+        installed = true;
+        offer = null;
+        close();
+      });
+      if (/[?&]install=1/.test(location.search) && !standalone()) {
+        bar = document.createElement('div');
+        bar.id = 'vb-install';
+        bar.innerHTML = '<p></p><button class="go" hidden>Установить</button>' +
+          '<button class="no" aria-label="Закрыть">✕</button>';
+        bar.querySelector('.go').onclick = window.vbInstallPrompt;
+        bar.querySelector('.no').onclick = close;
+        document.body.appendChild(bar);
+        draw();
+      }
+    })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+  <noscript>
+    <div style="max-width:34em;margin:12vh auto;padding:0 1.5em;
+                font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+                line-height:1.5;color:#3A5A7A">
+      <h1 style="font-size:1.4em;font-weight:500">Verbalingo Oʻzbekcha</h1>
+      <p>Узбекская лексика на латинице для русскоязычных: интервальное повторение, слово вводится в предложение, с падежами и формами.</p>
+      <p>Приложение работает на JavaScript — включите его и обновите страницу.</p>
+    </div>
+  </noscript>
+</body>
+</html>

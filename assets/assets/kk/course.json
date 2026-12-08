@@ -1,0 +1,943 @@
+{
+ "version": 1,
+ "levels": [
+  {
+   "level": 1,
+   "title": "Самое начало",
+   "blocks": [
+    {
+     "id": "1-01",
+     "topic": "Men studentpın: личные окончания",
+     "sentences": [
+      {
+       "id": "1-01-1",
+       "ru": "Я студент.",
+       "target": "Men studentpın.",
+       "alternatives": [
+        "Studentpın."
+       ]
+      },
+      {
+       "id": "1-01-2",
+       "ru": "Ты мой друг.",
+       "target": "Sen menıñ dosymsyñ.",
+       "alternatives": [
+        "Sen dosymsyñ.",
+        "Dosymsyñ."
+       ]
+      },
+      {
+       "id": "1-01-3",
+       "ru": "Он учитель.",
+       "target": "Ol mūğalım.",
+       "alternatives": []
+      },
+      {
+       "id": "1-01-4",
+       "ru": "Мы казахи.",
+       "target": "Bız qazaqpyz.",
+       "alternatives": [
+        "Qazaqpyz."
+       ]
+      },
+      {
+       "id": "1-01-5",
+       "ru": "Вы студенты.",
+       "target": "Sender studentsıñder.",
+       "alternatives": [
+        "Studentsıñder.",
+        "Sızder studentsızder.",
+        "Studentsızder."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-02",
+     "topic": "Būl, sol: это, тот",
+     "sentences": [
+      {
+       "id": "1-02-1",
+       "ru": "Это книга.",
+       "target": "Būl kıtap.",
+       "alternatives": []
+      },
+      {
+       "id": "1-02-2",
+       "ru": "Это дом.",
+       "target": "Būl üi.",
+       "alternatives": []
+      },
+      {
+       "id": "1-02-3",
+       "ru": "Тот дом большой.",
+       "target": "Sol üi ülken.",
+       "alternatives": [
+        "Anau üi ülken."
+       ]
+      },
+      {
+       "id": "1-02-4",
+       "ru": "Эта женщина — моя мама.",
+       "target": "Būl äiel menıñ anam.",
+       "alternatives": [
+        "Būl äiel anam."
+       ]
+      },
+      {
+       "id": "1-02-5",
+       "ru": "Это наша школа.",
+       "target": "Būl bızdıñ mektep.",
+       "alternatives": [
+        "Būl bızdıñ mektebımız.",
+        "Būl mektebımız."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-03",
+     "topic": "Menıñ kıtabym: мой, твой, его",
+     "sentences": [
+      {
+       "id": "1-03-1",
+       "ru": "Это моя книга.",
+       "target": "Būl menıñ kıtabym.",
+       "alternatives": [
+        "Būl kıtabym."
+       ]
+      },
+      {
+       "id": "1-03-2",
+       "ru": "Это твоя ручка.",
+       "target": "Būl senıñ qalamyñ.",
+       "alternatives": [
+        "Būl qalamyñ."
+       ]
+      },
+      {
+       "id": "1-03-3",
+       "ru": "Это его машина.",
+       "target": "Būl onyñ kölıgı.",
+       "alternatives": [
+        "Būl onyñ maşinasy."
+       ]
+      },
+      {
+       "id": "1-03-4",
+       "ru": "Мой дом большой.",
+       "target": "Menıñ üiım ülken.",
+       "alternatives": [
+        "Üiım ülken."
+       ]
+      },
+      {
+       "id": "1-03-5",
+       "ru": "Твоя комната маленькая.",
+       "target": "Senıñ bölmeñ kışkentai.",
+       "alternatives": [
+        "Bölmeñ kışkentai."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-04",
+     "topic": "Bar, joq: есть, нет",
+     "sentences": [
+      {
+       "id": "1-04-1",
+       "ru": "У меня есть книга.",
+       "target": "Mende kıtap bar.",
+       "alternatives": [
+        "Menıñ kıtabym bar."
+       ]
+      },
+      {
+       "id": "1-04-2",
+       "ru": "У него есть собака.",
+       "target": "Onda it bar.",
+       "alternatives": [
+        "Onyñ itı bar."
+       ]
+      },
+      {
+       "id": "1-04-3",
+       "ru": "У нас есть дом.",
+       "target": "Bızde üi bar.",
+       "alternatives": [
+        "Bızdıñ üiımız bar."
+       ]
+      },
+      {
+       "id": "1-04-4",
+       "ru": "У меня нет денег.",
+       "target": "Mende aqşa joq.",
+       "alternatives": [
+        "Menıñ aqşam joq."
+       ]
+      },
+      {
+       "id": "1-04-5",
+       "ru": "У тебя нет времени.",
+       "target": "Sende uaqyt joq.",
+       "alternatives": [
+        "Senıñ uaqytyñ joq."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-05",
+     "topic": "Köp: множественное число",
+     "sentences": [
+      {
+       "id": "1-05-1",
+       "ru": "Это книги.",
+       "target": "Būlar kıtaptar.",
+       "alternatives": [
+        "Būl kıtaptar."
+       ]
+      },
+      {
+       "id": "1-05-2",
+       "ru": "Это столы.",
+       "target": "Būlar üstelder.",
+       "alternatives": [
+        "Būl üstelder."
+       ]
+      },
+      {
+       "id": "1-05-3",
+       "ru": "Это яблоки.",
+       "target": "Būlar almalar.",
+       "alternatives": [
+        "Būl almalar."
+       ]
+      },
+      {
+       "id": "1-05-4",
+       "ru": "Это мои друзья.",
+       "target": "Būlar menıñ dostarym.",
+       "alternatives": [
+        "Būlar dostarym.",
+        "Būl menıñ dostarym.",
+        "Būl dostarym."
+       ]
+      },
+      {
+       "id": "1-05-5",
+       "ru": "Эти дома большие.",
+       "target": "Būl üiler ülken.",
+       "alternatives": []
+      }
+     ]
+    },
+    {
+     "id": "1-06",
+     "topic": "Вопрос: ma, me, ba, be, pa, pe",
+     "sentences": [
+      {
+       "id": "1-06-1",
+       "ru": "Ты студент?",
+       "target": "Sen studentsıñ be?",
+       "alternatives": [
+        "Studentsıñ be?"
+       ]
+      },
+      {
+       "id": "1-06-2",
+       "ru": "Он учитель?",
+       "target": "Ol mūğalım be?",
+       "alternatives": []
+      },
+      {
+       "id": "1-06-3",
+       "ru": "Вы казахи?",
+       "target": "Sender qazaqsyñdar ma?",
+       "alternatives": [
+        "Qazaqsyñdar ma?",
+        "Sızder qazaqsyzdar ma?",
+        "Qazaqsyzdar ma?"
+       ]
+      },
+      {
+       "id": "1-06-4",
+       "ru": "Это твой дом?",
+       "target": "Būl senıñ üiıñ be?",
+       "alternatives": [
+        "Būl üiıñ be?"
+       ]
+      },
+      {
+       "id": "1-06-5",
+       "ru": "Это книга?",
+       "target": "Būl kıtap pa?",
+       "alternatives": []
+      }
+     ]
+    },
+    {
+     "id": "1-07",
+     "topic": "Отрицание: emes",
+     "sentences": [
+      {
+       "id": "1-07-1",
+       "ru": "Я не студент.",
+       "target": "Men student emespın.",
+       "alternatives": [
+        "Student emespın."
+       ]
+      },
+      {
+       "id": "1-07-2",
+       "ru": "Ты не ребёнок.",
+       "target": "Sen bala emessıñ.",
+       "alternatives": [
+        "Bala emessıñ."
+       ]
+      },
+      {
+       "id": "1-07-3",
+       "ru": "Он не учитель.",
+       "target": "Ol mūğalım emes.",
+       "alternatives": []
+      },
+      {
+       "id": "1-07-4",
+       "ru": "Мы не русские.",
+       "target": "Bız orys emespız.",
+       "alternatives": [
+        "Orys emespız."
+       ]
+      },
+      {
+       "id": "1-07-5",
+       "ru": "Это не моя книга.",
+       "target": "Būl menıñ kıtabym emes.",
+       "alternatives": [
+        "Būl kıtabym emes."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-08",
+     "topic": "Числа: ekı kıtap",
+     "sentences": [
+      {
+       "id": "1-08-1",
+       "ru": "У меня две книги.",
+       "target": "Mende ekı kıtap bar.",
+       "alternatives": [
+        "Menıñ ekı kıtabym bar."
+       ]
+      },
+      {
+       "id": "1-08-2",
+       "ru": "У нас пять яблок.",
+       "target": "Bızde bes alma bar.",
+       "alternatives": [
+        "Bızdıñ bes almamyz bar."
+       ]
+      },
+      {
+       "id": "1-08-3",
+       "ru": "Здесь семь домов.",
+       "target": "Mūnda jetı üi bar.",
+       "alternatives": [
+        "Būl jerde jetı üi bar."
+       ]
+      },
+      {
+       "id": "1-08-4",
+       "ru": "В классе десять студентов.",
+       "target": "Synypta on student bar.",
+       "alternatives": []
+      },
+      {
+       "id": "1-08-5",
+       "ru": "Мне двадцать лет.",
+       "target": "Menıñ jasym jiyrmada.",
+       "alternatives": [
+        "Men jiyrma jastamyn.",
+        "Jiyrma jastamyn."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-09",
+     "topic": "Qaida? Местный падеж -da, -de, -ta, -te",
+     "sentences": [
+      {
+       "id": "1-09-1",
+       "ru": "Книга на столе.",
+       "target": "Kıtap üstelde.",
+       "alternatives": []
+      },
+      {
+       "id": "1-09-2",
+       "ru": "Мама дома.",
+       "target": "Anam üide.",
+       "alternatives": []
+      },
+      {
+       "id": "1-09-3",
+       "ru": "Папа на работе.",
+       "target": "Äkem jūmysta.",
+       "alternatives": []
+      },
+      {
+       "id": "1-09-4",
+       "ru": "Дети в школе.",
+       "target": "Balalar mektepte.",
+       "alternatives": []
+      },
+      {
+       "id": "1-09-5",
+       "ru": "Магазин в городе.",
+       "target": "Düken qalada.",
+       "alternatives": []
+      }
+     ]
+    },
+    {
+     "id": "1-10",
+     "topic": "Men üidemın: где я",
+     "sentences": [
+      {
+       "id": "1-10-1",
+       "ru": "Я дома.",
+       "target": "Men üidemın.",
+       "alternatives": [
+        "Üidemın."
+       ]
+      },
+      {
+       "id": "1-10-2",
+       "ru": "Ты в школе?",
+       "target": "Sen mekteptesıñ be?",
+       "alternatives": [
+        "Mekteptesıñ be?"
+       ]
+      },
+      {
+       "id": "1-10-3",
+       "ru": "Он в магазине.",
+       "target": "Ol dükende.",
+       "alternatives": []
+      },
+      {
+       "id": "1-10-4",
+       "ru": "Мы в Алматы.",
+       "target": "Bız Almatydamyz.",
+       "alternatives": [
+        "Almatydamyz."
+       ]
+      },
+      {
+       "id": "1-10-5",
+       "ru": "Вы в городе?",
+       "target": "Sız qaladasyz ba?",
+       "alternatives": [
+        "Qaladasyz ba?",
+        "Sender qaladasyñdar ma?",
+        "Qaladasyñdar ma?",
+        "Sızder qaladasyzdar ma?",
+        "Qaladasyzdar ma?"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Каждый день",
+   "blocks": [
+    {
+     "id": "2-01",
+     "topic": "Baramyn, barasyñ, barady: настоящее-будущее время",
+     "sentences": [
+      {
+       "id": "2-01-1",
+       "ru": "Я живу в Алматы.",
+       "target": "Men Almatyda tūramyn.",
+       "alternatives": [
+        "Almatyda tūramyn."
+       ]
+      },
+      {
+       "id": "2-01-2",
+       "ru": "Ты хорошо пишешь.",
+       "target": "Sen jaqsy jazasyñ.",
+       "alternatives": [
+        "Jaqsy jazasyñ."
+       ]
+      },
+      {
+       "id": "2-01-3",
+       "ru": "Он работает в банке.",
+       "target": "Ol bankte jūmys ısteidı.",
+       "alternatives": []
+      },
+      {
+       "id": "2-01-4",
+       "ru": "Мы говорим по-казахски.",
+       "target": "Bız qazaqşa söileimız.",
+       "alternatives": [
+        "Qazaqşa söileimız."
+       ]
+      },
+      {
+       "id": "2-01-5",
+       "ru": "Вы много читаете.",
+       "target": "Sız köp oqisyz.",
+       "alternatives": [
+        "Köp oqisyz.",
+        "Sender köp oqisyñdar.",
+        "Köp oqisyñdar.",
+        "Sızder köp oqisyzdar.",
+        "Köp oqisyzdar."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-02",
+     "topic": "Отрицание: barmaimyn, ışpeimın",
+     "sentences": [
+      {
+       "id": "2-02-1",
+       "ru": "Я не пью кофе.",
+       "target": "Men kofe ışpeimın.",
+       "alternatives": [
+        "Kofe ışpeimın."
+       ]
+      },
+      {
+       "id": "2-02-2",
+       "ru": "Я не говорю по-английски.",
+       "target": "Men ağylşynşa söilemeimın.",
+       "alternatives": [
+        "Ağylşynşa söilemeimın."
+       ]
+      },
+      {
+       "id": "2-02-3",
+       "ru": "Он не работает.",
+       "target": "Ol jūmys ıstemeidı.",
+       "alternatives": []
+      },
+      {
+       "id": "2-02-4",
+       "ru": "Она не живёт здесь.",
+       "target": "Ol mūnda tūrmaidy.",
+       "alternatives": [
+        "Ol būl jerde tūrmaidy."
+       ]
+      },
+      {
+       "id": "2-02-5",
+       "ru": "Мы не едим мясо.",
+       "target": "Bız et jemeimız.",
+       "alternatives": [
+        "Et jemeimız."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-03",
+     "topic": "Qaida? Дательный падеж -ğa, -ge, -qa, -ke",
+     "sentences": [
+      {
+       "id": "2-03-1",
+       "ru": "Я хожу в школу.",
+       "target": "Men mektepke baramyn.",
+       "alternatives": [
+        "Mektepke baramyn."
+       ]
+      },
+      {
+       "id": "2-03-2",
+       "ru": "Ты пойдёшь домой?",
+       "target": "Sen üige barasyñ ba?",
+       "alternatives": [
+        "Üige barasyñ ba?"
+       ]
+      },
+      {
+       "id": "2-03-3",
+       "ru": "Он поедет в горы.",
+       "target": "Ol tauğa barady.",
+       "alternatives": [
+        "Ol taularğa barady."
+       ]
+      },
+      {
+       "id": "2-03-4",
+       "ru": "Мы ходим на работу.",
+       "target": "Bız jūmysqa baramyz.",
+       "alternatives": [
+        "Jūmysqa baramyz."
+       ]
+      },
+      {
+       "id": "2-03-5",
+       "ru": "Они поедут в город.",
+       "target": "Olar qalağa barady.",
+       "alternatives": []
+      }
+     ]
+    },
+    {
+     "id": "2-04",
+     "topic": "Qaidan? Исходный падеж -dan, -den, -tan, -ten, -nan, -nen",
+     "sentences": [
+      {
+       "id": "2-04-1",
+       "ru": "Я из Алматы.",
+       "target": "Men Almatydanmyn.",
+       "alternatives": [
+        "Almatydanmyn."
+       ]
+      },
+      {
+       "id": "2-04-2",
+       "ru": "Ты из России?",
+       "target": "Sen Reseidensıñ be?",
+       "alternatives": [
+        "Reseidensıñ be?"
+       ]
+      },
+      {
+       "id": "2-04-3",
+       "ru": "Он из Шымкента.",
+       "target": "Ol Şymkentten.",
+       "alternatives": []
+      },
+      {
+       "id": "2-04-4",
+       "ru": "Мама приходит из магазина.",
+       "target": "Anam dükennen keledı.",
+       "alternatives": []
+      },
+      {
+       "id": "2-04-5",
+       "ru": "Папа приходит с работы.",
+       "target": "Äkem jūmystan keledı.",
+       "alternatives": []
+      }
+     ]
+    },
+    {
+     "id": "2-05",
+     "topic": "Neni? Винительный падеж -ny, -nı, -dy, -dı, -ty, -tı",
+     "sentences": [
+      {
+       "id": "2-05-1",
+       "ru": "Я знаю этого человека.",
+       "target": "Men būl adamdy bılemın.",
+       "alternatives": [
+        "Būl adamdy bılemın."
+       ]
+      },
+      {
+       "id": "2-05-2",
+       "ru": "Ты видишь эту гору?",
+       "target": "Sen būl taudy köresıñ be?",
+       "alternatives": [
+        "Būl taudy köresıñ be?"
+       ]
+      },
+      {
+       "id": "2-05-3",
+       "ru": "Я беру твою ручку.",
+       "target": "Men senıñ qalamyñdy alamyn.",
+       "alternatives": [
+        "Senıñ qalamyñdy alamyn.",
+        "Qalamyñdy alamyn."
+       ]
+      },
+      {
+       "id": "2-05-4",
+       "ru": "Мы знаем этот город.",
+       "target": "Bız būl qalany bılemız.",
+       "alternatives": [
+        "Būl qalany bılemız."
+       ]
+      },
+      {
+       "id": "2-05-5",
+       "ru": "Я его не знаю.",
+       "target": "Men ony bılmeimın.",
+       "alternatives": [
+        "Ony bılmeimın."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-06",
+     "topic": "Keşe: прошедшее время -dy, -dı, -ty, -tı",
+     "sentences": [
+      {
+       "id": "2-06-1",
+       "ru": "Вчера я ходил в школу.",
+       "target": "Keşe men mektepke bardym.",
+       "alternatives": [
+        "Men keşe mektepke bardym.",
+        "Keşe mektepke bardym."
+       ]
+      },
+      {
+       "id": "2-06-2",
+       "ru": "Ты вчера работал?",
+       "target": "Sen keşe jūmys ıstedıñ be?",
+       "alternatives": [
+        "Keşe sen jūmys ıstedıñ be?",
+        "Keşe jūmys ıstedıñ be?"
+       ]
+      },
+      {
+       "id": "2-06-3",
+       "ru": "Он пришёл домой.",
+       "target": "Ol üige keldı.",
+       "alternatives": []
+      },
+      {
+       "id": "2-06-4",
+       "ru": "Мы посмотрели фильм.",
+       "target": "Bız kino kördık.",
+       "alternatives": [
+        "Kino kördık.",
+        "Bız film kördık.",
+        "Film kördık."
+       ]
+      },
+      {
+       "id": "2-06-5",
+       "ru": "Вы купили хлеб?",
+       "target": "Sız nan aldyñyz ba?",
+       "alternatives": [
+        "Nan aldyñyz ba?",
+        "Sender nan aldyñdar ma?",
+        "Nan aldyñdar ma?",
+        "Sızder nan aldyñyzdar ma?",
+        "Nan aldyñyzdar ma?"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-07",
+     "topic": "Kerek: нужно",
+     "sentences": [
+      {
+       "id": "2-07-1",
+       "ru": "Мне нужна вода.",
+       "target": "Mağan su kerek.",
+       "alternatives": []
+      },
+      {
+       "id": "2-07-2",
+       "ru": "Мне нужно работать.",
+       "target": "Mağan jūmys ısteu kerek.",
+       "alternatives": [
+        "Menıñ jūmys ısteuım kerek.",
+        "Men jūmys ısteuım kerek.",
+        "Jūmys ısteuım kerek."
+       ]
+      },
+      {
+       "id": "2-07-3",
+       "ru": "Тебе нужно читать.",
+       "target": "Sağan oqu kerek.",
+       "alternatives": [
+        "Senıñ oquyñ kerek.",
+        "Sen oquyñ kerek.",
+        "Oquyñ kerek."
+       ]
+      },
+      {
+       "id": "2-07-4",
+       "ru": "Нам нужно идти в школу.",
+       "target": "Bızge mektepke baru kerek.",
+       "alternatives": [
+        "Bızdıñ mektepke baruymyz kerek.",
+        "Bız mektepke baruymyz kerek.",
+        "Mektepke baruymyz kerek."
+       ]
+      },
+      {
+       "id": "2-07-5",
+       "ru": "Нужно купить хлеб.",
+       "target": "Nan satyp alu kerek.",
+       "alternatives": [
+        "Nan alu kerek."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-08",
+     "topic": "Barğym keledı: хочется",
+     "sentences": [
+      {
+       "id": "2-08-1",
+       "ru": "Я хочу домой.",
+       "target": "Menıñ üige barğym keledı.",
+       "alternatives": [
+        "Men üige barğym keledı.",
+        "Üige barğym keledı.",
+        "Menıñ üige qaitqym keledı.",
+        "Men üige qaitqym keledı.",
+        "Üige qaitqym keledı."
+       ]
+      },
+      {
+       "id": "2-08-2",
+       "ru": "Я хочу есть.",
+       "target": "Menıñ tamaq jegım keledı.",
+       "alternatives": [
+        "Men tamaq jegım keledı.",
+        "Tamaq jegım keledı.",
+        "Jegım keledı.",
+        "Menıñ tamaq ışkım keledı.",
+        "Men tamaq ışkım keledı.",
+        "Tamaq ışkım keledı."
+       ]
+      },
+      {
+       "id": "2-08-3",
+       "ru": "Ты хочешь пить?",
+       "target": "Senıñ su ışkıñ kele me?",
+       "alternatives": [
+        "Sen su ışkıñ kele me?",
+        "Su ışkıñ kele me?",
+        "Işkıñ kele me?"
+       ]
+      },
+      {
+       "id": "2-08-4",
+       "ru": "Он хочет спать.",
+       "target": "Onyñ ūiyqtağysy keledı.",
+       "alternatives": []
+      },
+      {
+       "id": "2-08-5",
+       "ru": "Мы хотим жить в Алматы.",
+       "target": "Bızdıñ Almatyda tūrğymyz keledı.",
+       "alternatives": [
+        "Bız Almatyda tūrğymyz keledı.",
+        "Almatyda tūrğymyz keledı."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-09",
+     "topic": "Qalaimyn: хочу что-то",
+     "sentences": [
+      {
+       "id": "2-09-1",
+       "ru": "Я хочу чай.",
+       "target": "Men şai qalaimyn.",
+       "alternatives": [
+        "Şai qalaimyn."
+       ]
+      },
+      {
+       "id": "2-09-2",
+       "ru": "Что ты хочешь?",
+       "target": "Sen ne qalaisyñ?",
+       "alternatives": [
+        "Ne qalaisyñ?"
+       ]
+      },
+      {
+       "id": "2-09-3",
+       "ru": "Он хочет новую машину.",
+       "target": "Ol jaña kölık qalaidy.",
+       "alternatives": [
+        "Ol jaña maşina qalaidy."
+       ]
+      },
+      {
+       "id": "2-09-4",
+       "ru": "Мы хотим кофе.",
+       "target": "Bız kofe qalaimyz.",
+       "alternatives": [
+        "Kofe qalaimyz."
+       ]
+      },
+      {
+       "id": "2-09-5",
+       "ru": "Вы хотите чаю?",
+       "target": "Sız şai qalaisyz ba?",
+       "alternatives": [
+        "Şai qalaisyz ba?",
+        "Sender şai qalaisyñdar ma?",
+        "Şai qalaisyñdar ma?",
+        "Sızder şai qalaisyzdar ma?",
+        "Şai qalaisyzdar ma?"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-10",
+     "topic": "Keşe, bügın, erteñ",
+     "sentences": [
+      {
+       "id": "2-10-1",
+       "ru": "Вчера он написал письмо.",
+       "target": "Keşe ol hat jazdy.",
+       "alternatives": [
+        "Ol keşe hat jazdy."
+       ]
+      },
+      {
+       "id": "2-10-2",
+       "ru": "Мы вчера ели плов.",
+       "target": "Bız keşe palau jedık.",
+       "alternatives": [
+        "Keşe bız palau jedık.",
+        "Keşe palau jedık."
+       ]
+      },
+      {
+       "id": "2-10-3",
+       "ru": "Сегодня я работаю дома.",
+       "target": "Bügın men üide jūmys ısteimın.",
+       "alternatives": [
+        "Men bügın üide jūmys ısteimın.",
+        "Bügın üide jūmys ısteimın."
+       ]
+      },
+      {
+       "id": "2-10-4",
+       "ru": "Завтра я пойду в магазин.",
+       "target": "Erteñ men dükenge baramyn.",
+       "alternatives": [
+        "Men erteñ dükenge baramyn.",
+        "Erteñ dükenge baramyn."
+       ]
+      },
+      {
+       "id": "2-10-5",
+       "ru": "Ты завтра придёшь?",
+       "target": "Sen erteñ kelesıñ be?",
+       "alternatives": [
+        "Erteñ sen kelesıñ be?",
+        "Erteñ kelesıñ be?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

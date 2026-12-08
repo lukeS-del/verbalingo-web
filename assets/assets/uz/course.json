@@ -1,0 +1,1009 @@
+{
+ "version": 1,
+ "levels": [
+  {
+   "level": 1,
+   "title": "Самое начало",
+   "blocks": [
+    {
+     "id": "1-01",
+     "topic": "Men talabaman: личные окончания",
+     "sentences": [
+      {
+       "id": "1-01-1",
+       "ru": "Я студент.",
+       "target": "Men talabaman.",
+       "alternatives": [
+        "Talabaman."
+       ]
+      },
+      {
+       "id": "1-01-2",
+       "ru": "Ты мой друг.",
+       "target": "Sen mening doʻstimsan.",
+       "alternatives": [
+        "Sen doʻstimsan.",
+        "Mening doʻstimsan.",
+        "Doʻstimsan."
+       ]
+      },
+      {
+       "id": "1-01-3",
+       "ru": "Азиз учитель.",
+       "target": "Aziz oʻqituvchi.",
+       "alternatives": []
+      },
+      {
+       "id": "1-01-4",
+       "ru": "Мы узбеки.",
+       "target": "Biz oʻzbekmiz.",
+       "alternatives": [
+        "Oʻzbekmiz."
+       ]
+      },
+      {
+       "id": "1-01-5",
+       "ru": "Вы студенты.",
+       "target": "Sizlar talabasizlar.",
+       "alternatives": [
+        "Talabasizlar.",
+        "Siz talabasiz.",
+        "Talabasiz."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-02",
+     "topic": "Bu, u: это, тот",
+     "sentences": [
+      {
+       "id": "1-02-1",
+       "ru": "Это книга.",
+       "target": "Bu kitob.",
+       "alternatives": []
+      },
+      {
+       "id": "1-02-2",
+       "ru": "Это дом.",
+       "target": "Bu uy.",
+       "alternatives": []
+      },
+      {
+       "id": "1-02-3",
+       "ru": "Тот дом большой.",
+       "target": "U uy katta.",
+       "alternatives": [
+        "Anavi uy katta.",
+        "Ana u uy katta."
+       ]
+      },
+      {
+       "id": "1-02-4",
+       "ru": "Эта женщина — моя мама.",
+       "target": "Bu ayol mening onam.",
+       "alternatives": [
+        "Bu ayol onam."
+       ]
+      },
+      {
+       "id": "1-02-5",
+       "ru": "Это наша школа.",
+       "target": "Bu bizning maktabimiz.",
+       "alternatives": [
+        "Bu maktabimiz.",
+        "Bu bizning maktab."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-03",
+     "topic": "Mening kitobim: мой, твой, его",
+     "sentences": [
+      {
+       "id": "1-03-1",
+       "ru": "Это моя книга.",
+       "target": "Bu mening kitobim.",
+       "alternatives": [
+        "Bu kitobim."
+       ]
+      },
+      {
+       "id": "1-03-2",
+       "ru": "Это твоя ручка.",
+       "target": "Bu sening ruchkang.",
+       "alternatives": [
+        "Bu ruchkang.",
+        "Bu sening qalaming.",
+        "Bu qalaming."
+       ]
+      },
+      {
+       "id": "1-03-3",
+       "ru": "Это его машина.",
+       "target": "Bu uning mashinasi.",
+       "alternatives": []
+      },
+      {
+       "id": "1-03-4",
+       "ru": "Мой дом большой.",
+       "target": "Mening uyim katta.",
+       "alternatives": [
+        "Uyim katta."
+       ]
+      },
+      {
+       "id": "1-03-5",
+       "ru": "Твоя комната маленькая.",
+       "target": "Sening xonang kichik.",
+       "alternatives": [
+        "Xonang kichik.",
+        "Sening xonang kichkina.",
+        "Xonang kichkina."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-04",
+     "topic": "Bor, yo'q: есть, нет",
+     "sentences": [
+      {
+       "id": "1-04-1",
+       "ru": "У меня есть книга.",
+       "target": "Menda kitob bor.",
+       "alternatives": [
+        "Mening kitobim bor.",
+        "Kitobim bor."
+       ]
+      },
+      {
+       "id": "1-04-2",
+       "ru": "У него есть собака.",
+       "target": "Unda it bor.",
+       "alternatives": [
+        "Uning iti bor."
+       ]
+      },
+      {
+       "id": "1-04-3",
+       "ru": "У нас есть дом.",
+       "target": "Bizda uy bor.",
+       "alternatives": [
+        "Bizning uyimiz bor.",
+        "Uyimiz bor."
+       ]
+      },
+      {
+       "id": "1-04-4",
+       "ru": "У меня нет денег.",
+       "target": "Menda pul yoʻq.",
+       "alternatives": [
+        "Mening pulim yoʻq.",
+        "Pulim yoʻq."
+       ]
+      },
+      {
+       "id": "1-04-5",
+       "ru": "У тебя нет времени.",
+       "target": "Senda vaqt yoʻq.",
+       "alternatives": [
+        "Sening vaqting yoʻq.",
+        "Vaqting yoʻq."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-05",
+     "topic": "Ko'plik: -lar",
+     "sentences": [
+      {
+       "id": "1-05-1",
+       "ru": "Это книги.",
+       "target": "Bular kitoblar.",
+       "alternatives": [
+        "Bu kitoblar."
+       ]
+      },
+      {
+       "id": "1-05-2",
+       "ru": "Это столы.",
+       "target": "Bular stollar.",
+       "alternatives": [
+        "Bu stollar."
+       ]
+      },
+      {
+       "id": "1-05-3",
+       "ru": "Это яблоки.",
+       "target": "Bular olmalar.",
+       "alternatives": [
+        "Bu olmalar."
+       ]
+      },
+      {
+       "id": "1-05-4",
+       "ru": "Это мои друзья.",
+       "target": "Bular mening doʻstlarim.",
+       "alternatives": [
+        "Bular doʻstlarim.",
+        "Bu mening doʻstlarim.",
+        "Bu doʻstlarim."
+       ]
+      },
+      {
+       "id": "1-05-5",
+       "ru": "Эти дома большие.",
+       "target": "Bu uylar katta.",
+       "alternatives": []
+      }
+     ]
+    },
+    {
+     "id": "1-06",
+     "topic": "Вопрос: -mi",
+     "sentences": [
+      {
+       "id": "1-06-1",
+       "ru": "Ты студент?",
+       "target": "Sen talabamisan?",
+       "alternatives": [
+        "Talabamisan?",
+        "Sen talabasanmi?",
+        "Talabasanmi?"
+       ]
+      },
+      {
+       "id": "1-06-2",
+       "ru": "Он учитель?",
+       "target": "U oʻqituvchimi?",
+       "alternatives": []
+      },
+      {
+       "id": "1-06-3",
+       "ru": "Вы узбеки?",
+       "target": "Sizlar oʻzbekmisizlar?",
+       "alternatives": [
+        "Oʻzbekmisizlar?",
+        "Sizlar oʻzbeksizlarmi?",
+        "Oʻzbeksizlarmi?",
+        "Siz oʻzbekmisiz?",
+        "Oʻzbekmisiz?",
+        "Siz oʻzbeksizmi?",
+        "Oʻzbeksizmi?"
+       ]
+      },
+      {
+       "id": "1-06-4",
+       "ru": "Это твой дом?",
+       "target": "Bu sening uyingmi?",
+       "alternatives": [
+        "Bu uyingmi?"
+       ]
+      },
+      {
+       "id": "1-06-5",
+       "ru": "Это книга?",
+       "target": "Bu kitobmi?",
+       "alternatives": []
+      }
+     ]
+    },
+    {
+     "id": "1-07",
+     "topic": "Отрицание: emas",
+     "sentences": [
+      {
+       "id": "1-07-1",
+       "ru": "Я не студент.",
+       "target": "Men talaba emasman.",
+       "alternatives": [
+        "Talaba emasman."
+       ]
+      },
+      {
+       "id": "1-07-2",
+       "ru": "Ты не ребёнок.",
+       "target": "Sen bola emassan.",
+       "alternatives": [
+        "Bola emassan."
+       ]
+      },
+      {
+       "id": "1-07-3",
+       "ru": "Малика не учительница.",
+       "target": "Malika oʻqituvchi emas.",
+       "alternatives": []
+      },
+      {
+       "id": "1-07-4",
+       "ru": "Мы не русские.",
+       "target": "Biz rus emasmiz.",
+       "alternatives": [
+        "Rus emasmiz."
+       ]
+      },
+      {
+       "id": "1-07-5",
+       "ru": "Это не моя книга.",
+       "target": "Bu mening kitobim emas.",
+       "alternatives": [
+        "Bu kitobim emas."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-08",
+     "topic": "Числа: ikkita kitob",
+     "sentences": [
+      {
+       "id": "1-08-1",
+       "ru": "У меня две книги.",
+       "target": "Menda ikkita kitob bor.",
+       "alternatives": [
+        "Menda ikki kitob bor.",
+        "Mening ikkita kitobim bor.",
+        "Mening ikki kitobim bor.",
+        "Ikkita kitobim bor.",
+        "Ikki kitobim bor."
+       ]
+      },
+      {
+       "id": "1-08-2",
+       "ru": "У нас пять яблок.",
+       "target": "Bizda beshta olma bor.",
+       "alternatives": [
+        "Bizda besh olma bor.",
+        "Bizning beshta olmamiz bor.",
+        "Bizning besh olmamiz bor.",
+        "Beshta olmamiz bor.",
+        "Besh olmamiz bor."
+       ]
+      },
+      {
+       "id": "1-08-3",
+       "ru": "Здесь семь домов.",
+       "target": "Bu yerda yettita uy bor.",
+       "alternatives": [
+        "Bu yerda yetti uy bor.",
+        "Shu yerda yettita uy bor.",
+        "Shu yerda yetti uy bor."
+       ]
+      },
+      {
+       "id": "1-08-4",
+       "ru": "В классе десять студентов.",
+       "target": "Sinfda oʻnta talaba bor.",
+       "alternatives": [
+        "Sinfda oʻn talaba bor."
+       ]
+      },
+      {
+       "id": "1-08-5",
+       "ru": "Мне двадцать лет.",
+       "target": "Men yigirma yoshdaman.",
+       "alternatives": [
+        "Yigirma yoshdaman.",
+        "Mening yoshim yigirmada.",
+        "Yoshim yigirmada."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1-09",
+     "topic": "Qayerda? Местный падеж -da",
+     "sentences": [
+      {
+       "id": "1-09-1",
+       "ru": "Книга на столе.",
+       "target": "Kitob stolda.",
+       "alternatives": [
+        "Kitob stol ustida."
+       ]
+      },
+      {
+       "id": "1-09-2",
+       "ru": "Мама дома.",
+       "target": "Onam uyda.",
+       "alternatives": [
+        "Oyim uyda."
+       ]
+      },
+      {
+       "id": "1-09-3",
+       "ru": "Папа на работе.",
+       "target": "Otam ishda.",
+       "alternatives": [
+        "Dadam ishda."
+       ]
+      },
+      {
+       "id": "1-09-4",
+       "ru": "Дети в школе.",
+       "target": "Bolalar maktabda.",
+       "alternatives": []
+      },
+      {
+       "id": "1-09-5",
+       "ru": "Магазин в городе.",
+       "target": "Doʻkon shaharda.",
+       "alternatives": []
+      }
+     ]
+    },
+    {
+     "id": "1-10",
+     "topic": "Men uydaman: где я",
+     "sentences": [
+      {
+       "id": "1-10-1",
+       "ru": "Я дома.",
+       "target": "Men uydaman.",
+       "alternatives": [
+        "Uydaman."
+       ]
+      },
+      {
+       "id": "1-10-2",
+       "ru": "Ты в школе?",
+       "target": "Sen maktabdamisan?",
+       "alternatives": [
+        "Maktabdamisan?",
+        "Sen maktabdasanmi?",
+        "Maktabdasanmi?"
+       ]
+      },
+      {
+       "id": "1-10-3",
+       "ru": "Он в магазине.",
+       "target": "U doʻkonda.",
+       "alternatives": []
+      },
+      {
+       "id": "1-10-4",
+       "ru": "Мы в Ташкенте.",
+       "target": "Biz Toshkentdamiz.",
+       "alternatives": [
+        "Toshkentdamiz."
+       ]
+      },
+      {
+       "id": "1-10-5",
+       "ru": "Вы в городе?",
+       "target": "Siz shahardamisiz?",
+       "alternatives": [
+        "Shahardamisiz?",
+        "Siz shahardasizmi?",
+        "Shahardasizmi?",
+        "Sizlar shahardamisizlar?",
+        "Shahardamisizlar?",
+        "Sizlar shahardasizlarmi?",
+        "Shahardasizlarmi?"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Каждый день",
+   "blocks": [
+    {
+     "id": "2-01",
+     "topic": "Boraman, borasan, boradi: настоящее-будущее время",
+     "sentences": [
+      {
+       "id": "2-01-1",
+       "ru": "Я живу в Ташкенте.",
+       "target": "Men Toshkentda yashayman.",
+       "alternatives": [
+        "Toshkentda yashayman."
+       ]
+      },
+      {
+       "id": "2-01-2",
+       "ru": "Ты хорошо пишешь.",
+       "target": "Sen yaxshi yozasan.",
+       "alternatives": [
+        "Yaxshi yozasan."
+       ]
+      },
+      {
+       "id": "2-01-3",
+       "ru": "Джасур работает в банке.",
+       "target": "Jasur bankda ishlaydi.",
+       "alternatives": []
+      },
+      {
+       "id": "2-01-4",
+       "ru": "Мы говорим по-узбекски.",
+       "target": "Biz oʻzbekcha gapiramiz.",
+       "alternatives": [
+        "Oʻzbekcha gapiramiz.",
+        "Biz oʻzbek tilida gapiramiz.",
+        "Oʻzbek tilida gapiramiz.",
+        "Biz oʻzbekcha gaplashamiz.",
+        "Oʻzbekcha gaplashamiz.",
+        "Biz oʻzbek tilida gaplashamiz.",
+        "Oʻzbek tilida gaplashamiz."
+       ]
+      },
+      {
+       "id": "2-01-5",
+       "ru": "Вы много читаете.",
+       "target": "Siz koʻp oʻqiysiz.",
+       "alternatives": [
+        "Koʻp oʻqiysiz.",
+        "Sizlar koʻp oʻqiysizlar.",
+        "Koʻp oʻqiysizlar."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-02",
+     "topic": "Отрицание: bormayman, ichmayman",
+     "sentences": [
+      {
+       "id": "2-02-1",
+       "ru": "Я не пью кофе.",
+       "target": "Men qahva ichmayman.",
+       "alternatives": [
+        "Qahva ichmayman."
+       ]
+      },
+      {
+       "id": "2-02-2",
+       "ru": "Я не говорю по-английски.",
+       "target": "Men inglizcha gapirmayman.",
+       "alternatives": [
+        "Inglizcha gapirmayman.",
+        "Men ingliz tilida gapirmayman.",
+        "Ingliz tilida gapirmayman."
+       ]
+      },
+      {
+       "id": "2-02-3",
+       "ru": "Он не работает.",
+       "target": "U ishlamaydi.",
+       "alternatives": []
+      },
+      {
+       "id": "2-02-4",
+       "ru": "Она не живёт здесь.",
+       "target": "U bu yerda yashamaydi.",
+       "alternatives": [
+        "U shu yerda yashamaydi."
+       ]
+      },
+      {
+       "id": "2-02-5",
+       "ru": "Мы не едим мясо.",
+       "target": "Biz goʻsht yemaymiz.",
+       "alternatives": [
+        "Goʻsht yemaymiz."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-03",
+     "topic": "Qayerga? Дательный падеж -ga, -ka, -qa",
+     "sentences": [
+      {
+       "id": "2-03-1",
+       "ru": "Я хожу в школу.",
+       "target": "Men maktabga boraman.",
+       "alternatives": [
+        "Maktabga boraman."
+       ]
+      },
+      {
+       "id": "2-03-2",
+       "ru": "Ты пойдёшь домой?",
+       "target": "Sen uyga borasanmi?",
+       "alternatives": [
+        "Uyga borasanmi?",
+        "Sen uyga ketasanmi?",
+        "Uyga ketasanmi?"
+       ]
+      },
+      {
+       "id": "2-03-3",
+       "ru": "Он поедет в горы.",
+       "target": "U toqqa boradi.",
+       "alternatives": [
+        "U togʻlarga boradi."
+       ]
+      },
+      {
+       "id": "2-03-4",
+       "ru": "Мы ходим на работу.",
+       "target": "Biz ishga boramiz.",
+       "alternatives": [
+        "Ishga boramiz."
+       ]
+      },
+      {
+       "id": "2-03-5",
+       "ru": "Они поедут в город.",
+       "target": "Ular shaharga boradi.",
+       "alternatives": [
+        "Ular shaharga borishadi.",
+        "Ular shaharga boradilar."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-04",
+     "topic": "Qayerdan? Исходный падеж -dan",
+     "sentences": [
+      {
+       "id": "2-04-1",
+       "ru": "Я из Ташкента.",
+       "target": "Men Toshkentdanman.",
+       "alternatives": [
+        "Toshkentdanman."
+       ]
+      },
+      {
+       "id": "2-04-2",
+       "ru": "Ты из России?",
+       "target": "Sen Rossiyadanmisan?",
+       "alternatives": [
+        "Rossiyadanmisan?",
+        "Sen Rossiyadansanmi?",
+        "Rossiyadansanmi?"
+       ]
+      },
+      {
+       "id": "2-04-3",
+       "ru": "Малика из Бухары.",
+       "target": "Malika Buxorodan.",
+       "alternatives": []
+      },
+      {
+       "id": "2-04-4",
+       "ru": "Мама приходит из магазина.",
+       "target": "Onam doʻkondan keladi.",
+       "alternatives": [
+        "Oyim doʻkondan keladi."
+       ]
+      },
+      {
+       "id": "2-04-5",
+       "ru": "Папа приходит с работы.",
+       "target": "Otam ishdan keladi.",
+       "alternatives": [
+        "Dadam ishdan keladi."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-05",
+     "topic": "Nimani? Винительный падеж -ni",
+     "sentences": [
+      {
+       "id": "2-05-1",
+       "ru": "Я знаю этого человека.",
+       "target": "Men bu odamni taniyman.",
+       "alternatives": [
+        "Bu odamni taniyman.",
+        "Men bu odamni bilaman.",
+        "Bu odamni bilaman."
+       ]
+      },
+      {
+       "id": "2-05-2",
+       "ru": "Ты знаешь моего брата?",
+       "target": "Sen akamni taniysanmi?",
+       "alternatives": [
+        "Akamni taniysanmi?",
+        "Sen mening akamni taniysanmi?",
+        "Mening akamni taniysanmi?",
+        "Sen ukamni taniysanmi?",
+        "Ukamni taniysanmi?",
+        "Sen mening ukamni taniysanmi?",
+        "Mening ukamni taniysanmi?"
+       ]
+      },
+      {
+       "id": "2-05-3",
+       "ru": "Я беру твою ручку.",
+       "target": "Men sening ruchkangni olaman.",
+       "alternatives": [
+        "Sening ruchkangni olaman.",
+        "Men ruchkangni olaman.",
+        "Ruchkangni olaman."
+       ]
+      },
+      {
+       "id": "2-05-4",
+       "ru": "Мы знаем этот город.",
+       "target": "Biz bu shaharni bilamiz.",
+       "alternatives": [
+        "Bu shaharni bilamiz."
+       ]
+      },
+      {
+       "id": "2-05-5",
+       "ru": "Я его не знаю.",
+       "target": "Men uni tanimayman.",
+       "alternatives": [
+        "Uni tanimayman.",
+        "Men uni bilmayman.",
+        "Uni bilmayman."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-06",
+     "topic": "Kecha: прошедшее время -di",
+     "sentences": [
+      {
+       "id": "2-06-1",
+       "ru": "Вчера я ходил в школу.",
+       "target": "Kecha men maktabga bordim.",
+       "alternatives": [
+        "Men kecha maktabga bordim.",
+        "Kecha maktabga bordim."
+       ]
+      },
+      {
+       "id": "2-06-2",
+       "ru": "Ты вчера работал?",
+       "target": "Sen kecha ishladingmi?",
+       "alternatives": [
+        "Kecha sen ishladingmi?",
+        "Kecha ishladingmi?"
+       ]
+      },
+      {
+       "id": "2-06-3",
+       "ru": "Он пришёл домой.",
+       "target": "U uyga keldi.",
+       "alternatives": []
+      },
+      {
+       "id": "2-06-4",
+       "ru": "Мы посмотрели фильм.",
+       "target": "Biz film koʻrdik.",
+       "alternatives": [
+        "Film koʻrdik.",
+        "Biz kino koʻrdik.",
+        "Kino koʻrdik."
+       ]
+      },
+      {
+       "id": "2-06-5",
+       "ru": "Вы купили хлеб?",
+       "target": "Siz non oldingizmi?",
+       "alternatives": [
+        "Non oldingizmi?",
+        "Siz non sotib oldingizmi?",
+        "Non sotib oldingizmi?",
+        "Sizlar non oldingizlarmi?",
+        "Non oldingizlarmi?",
+        "Sizlar non sotib oldingizlarmi?",
+        "Non sotib oldingizlarmi?"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-07",
+     "topic": "Kerak: нужно",
+     "sentences": [
+      {
+       "id": "2-07-1",
+       "ru": "Мне нужна вода.",
+       "target": "Menga suv kerak.",
+       "alternatives": []
+      },
+      {
+       "id": "2-07-2",
+       "ru": "Мне нужно работать.",
+       "target": "Men ishlashim kerak.",
+       "alternatives": [
+        "Mening ishlashim kerak.",
+        "Ishlashim kerak.",
+        "Menga ishlash kerak."
+       ]
+      },
+      {
+       "id": "2-07-3",
+       "ru": "Тебе нужно читать.",
+       "target": "Sen oʻqishing kerak.",
+       "alternatives": [
+        "Sening oʻqishing kerak.",
+        "Oʻqishing kerak.",
+        "Senga oʻqish kerak."
+       ]
+      },
+      {
+       "id": "2-07-4",
+       "ru": "Нам нужно идти в школу.",
+       "target": "Biz maktabga borishimiz kerak.",
+       "alternatives": [
+        "Bizning maktabga borishimiz kerak.",
+        "Maktabga borishimiz kerak.",
+        "Bizga maktabga borish kerak."
+       ]
+      },
+      {
+       "id": "2-07-5",
+       "ru": "Нужно купить хлеб.",
+       "target": "Non sotib olish kerak.",
+       "alternatives": [
+        "Non olish kerak."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-08",
+     "topic": "Uyga ketgim keladi: хочется",
+     "sentences": [
+      {
+       "id": "2-08-1",
+       "ru": "Я хочу домой.",
+       "target": "Mening uyga ketgim keladi.",
+       "alternatives": [
+        "Men uyga ketgim keladi.",
+        "Uyga ketgim keladi.",
+        "Mening uyga borgim keladi.",
+        "Men uyga borgim keladi.",
+        "Uyga borgim keladi.",
+        "Men uyga ketmoqchiman.",
+        "Uyga ketmoqchiman."
+       ]
+      },
+      {
+       "id": "2-08-2",
+       "ru": "Я хочу есть.",
+       "target": "Mening ovqat yegim keladi.",
+       "alternatives": [
+        "Men ovqat yegim keladi.",
+        "Ovqat yegim keladi.",
+        "Yegim keladi.",
+        "Mening qornim och.",
+        "Qornim och."
+       ]
+      },
+      {
+       "id": "2-08-3",
+       "ru": "Ты хочешь пить?",
+       "target": "Sening suv ichging keladimi?",
+       "alternatives": [
+        "Sen suv ichging keladimi?",
+        "Suv ichging keladimi?",
+        "Ichging keladimi?",
+        "Sen chanqadingmi?",
+        "Chanqadingmi?"
+       ]
+      },
+      {
+       "id": "2-08-4",
+       "ru": "Он хочет спать.",
+       "target": "Uning uxlagisi keladi.",
+       "alternatives": []
+      },
+      {
+       "id": "2-08-5",
+       "ru": "Мы хотим жить в Самарканде.",
+       "target": "Bizning Samarqandda yashagimiz keladi.",
+       "alternatives": [
+        "Biz Samarqandda yashagimiz keladi.",
+        "Samarqandda yashagimiz keladi."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-09",
+     "topic": "Xohlayman: хочу что-то",
+     "sentences": [
+      {
+       "id": "2-09-1",
+       "ru": "Я хочу чай.",
+       "target": "Men choy xohlayman.",
+       "alternatives": [
+        "Choy xohlayman."
+       ]
+      },
+      {
+       "id": "2-09-2",
+       "ru": "Что ты хочешь?",
+       "target": "Sen nima xohlaysan?",
+       "alternatives": [
+        "Nima xohlaysan?"
+       ]
+      },
+      {
+       "id": "2-09-3",
+       "ru": "Он хочет новую машину.",
+       "target": "U yangi mashina xohlaydi.",
+       "alternatives": []
+      },
+      {
+       "id": "2-09-4",
+       "ru": "Мы хотим кофе.",
+       "target": "Biz qahva xohlaymiz.",
+       "alternatives": [
+        "Qahva xohlaymiz."
+       ]
+      },
+      {
+       "id": "2-09-5",
+       "ru": "Вы хотите чаю?",
+       "target": "Siz choy xohlaysizmi?",
+       "alternatives": [
+        "Choy xohlaysizmi?",
+        "Sizlar choy xohlaysizlarmi?",
+        "Choy xohlaysizlarmi?"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2-10",
+     "topic": "Kecha, bugun, ertaga",
+     "sentences": [
+      {
+       "id": "2-10-1",
+       "ru": "Вчера Дилноза написала письмо.",
+       "target": "Kecha Dilnoza xat yozdi.",
+       "alternatives": [
+        "Dilnoza kecha xat yozdi."
+       ]
+      },
+      {
+       "id": "2-10-2",
+       "ru": "Мы вчера ели плов.",
+       "target": "Biz kecha palov yedik.",
+       "alternatives": [
+        "Kecha biz palov yedik.",
+        "Kecha palov yedik."
+       ]
+      },
+      {
+       "id": "2-10-3",
+       "ru": "Сегодня я работаю дома.",
+       "target": "Bugun men uyda ishlayman.",
+       "alternatives": [
+        "Men bugun uyda ishlayman.",
+        "Bugun uyda ishlayman."
+       ]
+      },
+      {
+       "id": "2-10-4",
+       "ru": "Завтра я пойду в магазин.",
+       "target": "Ertaga men doʻkonga boraman.",
+       "alternatives": [
+        "Men ertaga doʻkonga boraman.",
+        "Ertaga doʻkonga boraman."
+       ]
+      },
+      {
+       "id": "2-10-5",
+       "ru": "Ты завтра придёшь?",
+       "target": "Sen ertaga kelasanmi?",
+       "alternatives": [
+        "Ertaga sen kelasanmi?",
+        "Ertaga kelasanmi?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
