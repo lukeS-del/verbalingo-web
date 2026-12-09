@@ -7,445 +7,445 @@
    "blocks": [
     {
      "id": "1-01",
-     "topic": "Men studentpın: личные окончания",
+     "topic": "Мен студентпін: личные окончания",
      "sentences": [
       {
        "id": "1-01-1",
        "ru": "Я студент.",
-       "target": "Men studentpın.",
+       "target": "Мен студентпін.",
        "alternatives": [
-        "Studentpın."
+        "Студентпін."
        ]
       },
       {
        "id": "1-01-2",
        "ru": "Ты мой друг.",
-       "target": "Sen menıñ dosymsyñ.",
+       "target": "Сен менің досымсың.",
        "alternatives": [
-        "Sen dosymsyñ.",
-        "Dosymsyñ."
+        "Сен досымсың.",
+        "Досымсың."
        ]
       },
       {
        "id": "1-01-3",
        "ru": "Он учитель.",
-       "target": "Ol mūğalım.",
+       "target": "Ол мұғалім.",
        "alternatives": []
       },
       {
        "id": "1-01-4",
        "ru": "Мы казахи.",
-       "target": "Bız qazaqpyz.",
+       "target": "Біз қазақпыз.",
        "alternatives": [
-        "Qazaqpyz."
+        "Қазақпыз."
        ]
       },
       {
        "id": "1-01-5",
        "ru": "Вы студенты.",
-       "target": "Sender studentsıñder.",
+       "target": "Сендер студентсіңдер.",
        "alternatives": [
-        "Studentsıñder.",
-        "Sızder studentsızder.",
-        "Studentsızder."
+        "Студентсіңдер.",
+        "Сіздер студентсіздер.",
+        "Студентсіздер."
        ]
       }
      ]
     },
     {
      "id": "1-02",
-     "topic": "Būl, sol: это, тот",
+     "topic": "Бұл, сол: это, тот",
      "sentences": [
       {
        "id": "1-02-1",
        "ru": "Это книга.",
-       "target": "Būl kıtap.",
+       "target": "Бұл кітап.",
        "alternatives": []
       },
       {
        "id": "1-02-2",
        "ru": "Это дом.",
-       "target": "Būl üi.",
+       "target": "Бұл үй.",
        "alternatives": []
       },
       {
        "id": "1-02-3",
        "ru": "Тот дом большой.",
-       "target": "Sol üi ülken.",
+       "target": "Сол үй үлкен.",
        "alternatives": [
-        "Anau üi ülken."
+        "Анау үй үлкен."
        ]
       },
       {
        "id": "1-02-4",
        "ru": "Эта женщина — моя мама.",
-       "target": "Būl äiel menıñ anam.",
+       "target": "Бұл әйел менің анам.",
        "alternatives": [
-        "Būl äiel anam."
+        "Бұл әйел анам."
        ]
       },
       {
        "id": "1-02-5",
        "ru": "Это наша школа.",
-       "target": "Būl bızdıñ mektep.",
+       "target": "Бұл біздің мектеп.",
        "alternatives": [
-        "Būl bızdıñ mektebımız.",
-        "Būl mektebımız."
+        "Бұл біздің мектебіміз.",
+        "Бұл мектебіміз."
        ]
       }
      ]
     },
     {
      "id": "1-03",
-     "topic": "Menıñ kıtabym: мой, твой, его",
+     "topic": "Менің кітабым: мой, твой, его",
      "sentences": [
       {
        "id": "1-03-1",
        "ru": "Это моя книга.",
-       "target": "Būl menıñ kıtabym.",
+       "target": "Бұл менің кітабым.",
        "alternatives": [
-        "Būl kıtabym."
+        "Бұл кітабым."
        ]
       },
       {
        "id": "1-03-2",
        "ru": "Это твоя ручка.",
-       "target": "Būl senıñ qalamyñ.",
+       "target": "Бұл сенің қаламың.",
        "alternatives": [
-        "Būl qalamyñ."
+        "Бұл қаламың."
        ]
       },
       {
        "id": "1-03-3",
        "ru": "Это его машина.",
-       "target": "Būl onyñ kölıgı.",
+       "target": "Бұл оның көлігі.",
        "alternatives": [
-        "Būl onyñ maşinasy."
+        "Бұл оның машинасы."
        ]
       },
       {
        "id": "1-03-4",
        "ru": "Мой дом большой.",
-       "target": "Menıñ üiım ülken.",
+       "target": "Менің үйім үлкен.",
        "alternatives": [
-        "Üiım ülken."
+        "Үйім үлкен."
        ]
       },
       {
        "id": "1-03-5",
        "ru": "Твоя комната маленькая.",
-       "target": "Senıñ bölmeñ kışkentai.",
+       "target": "Сенің бөлмең кішкентай.",
        "alternatives": [
-        "Bölmeñ kışkentai."
+        "Бөлмең кішкентай."
        ]
       }
      ]
     },
     {
      "id": "1-04",
-     "topic": "Bar, joq: есть, нет",
+     "topic": "Бар, жоқ: есть, нет",
      "sentences": [
       {
        "id": "1-04-1",
        "ru": "У меня есть книга.",
-       "target": "Mende kıtap bar.",
+       "target": "Менде кітап бар.",
        "alternatives": [
-        "Menıñ kıtabym bar."
+        "Менің кітабым бар."
        ]
       },
       {
        "id": "1-04-2",
        "ru": "У него есть собака.",
-       "target": "Onda it bar.",
+       "target": "Онда ит бар.",
        "alternatives": [
-        "Onyñ itı bar."
+        "Оның иті бар."
        ]
       },
       {
        "id": "1-04-3",
        "ru": "У нас есть дом.",
-       "target": "Bızde üi bar.",
+       "target": "Бізде үй бар.",
        "alternatives": [
-        "Bızdıñ üiımız bar."
+        "Біздің үйіміз бар."
        ]
       },
       {
        "id": "1-04-4",
        "ru": "У меня нет денег.",
-       "target": "Mende aqşa joq.",
+       "target": "Менде ақша жоқ.",
        "alternatives": [
-        "Menıñ aqşam joq."
+        "Менің ақшам жоқ."
        ]
       },
       {
        "id": "1-04-5",
        "ru": "У тебя нет времени.",
-       "target": "Sende uaqyt joq.",
+       "target": "Сенде уақыт жоқ.",
        "alternatives": [
-        "Senıñ uaqytyñ joq."
+        "Сенің уақытың жоқ."
        ]
       }
      ]
     },
     {
      "id": "1-05",
-     "topic": "Köp: множественное число",
+     "topic": "Көп: множественное число",
      "sentences": [
       {
        "id": "1-05-1",
        "ru": "Это книги.",
-       "target": "Būlar kıtaptar.",
+       "target": "Бұлар кітаптар.",
        "alternatives": [
-        "Būl kıtaptar."
+        "Бұл кітаптар."
        ]
       },
       {
        "id": "1-05-2",
        "ru": "Это столы.",
-       "target": "Būlar üstelder.",
+       "target": "Бұлар үстелдер.",
        "alternatives": [
-        "Būl üstelder."
+        "Бұл үстелдер."
        ]
       },
       {
        "id": "1-05-3",
        "ru": "Это яблоки.",
-       "target": "Būlar almalar.",
+       "target": "Бұлар алмалар.",
        "alternatives": [
-        "Būl almalar."
+        "Бұл алмалар."
        ]
       },
       {
        "id": "1-05-4",
        "ru": "Это мои друзья.",
-       "target": "Būlar menıñ dostarym.",
+       "target": "Бұлар менің достарым.",
        "alternatives": [
-        "Būlar dostarym.",
-        "Būl menıñ dostarym.",
-        "Būl dostarym."
+        "Бұлар достарым.",
+        "Бұл менің достарым.",
+        "Бұл достарым."
        ]
       },
       {
        "id": "1-05-5",
        "ru": "Эти дома большие.",
-       "target": "Būl üiler ülken.",
+       "target": "Бұл үйлер үлкен.",
        "alternatives": []
       }
      ]
     },
     {
      "id": "1-06",
-     "topic": "Вопрос: ma, me, ba, be, pa, pe",
+     "topic": "Вопрос: ма, ме, ба, бе, па, пе",
      "sentences": [
       {
        "id": "1-06-1",
        "ru": "Ты студент?",
-       "target": "Sen studentsıñ be?",
+       "target": "Сен студентсің бе?",
        "alternatives": [
-        "Studentsıñ be?"
+        "Студентсің бе?"
        ]
       },
       {
        "id": "1-06-2",
        "ru": "Он учитель?",
-       "target": "Ol mūğalım be?",
+       "target": "Ол мұғалім бе?",
        "alternatives": []
       },
       {
        "id": "1-06-3",
        "ru": "Вы казахи?",
-       "target": "Sender qazaqsyñdar ma?",
+       "target": "Сендер қазақсыңдар ма?",
        "alternatives": [
-        "Qazaqsyñdar ma?",
-        "Sızder qazaqsyzdar ma?",
-        "Qazaqsyzdar ma?"
+        "Қазақсыңдар ма?",
+        "Сіздер қазақсыздар ма?",
+        "Қазақсыздар ма?"
        ]
       },
       {
        "id": "1-06-4",
        "ru": "Это твой дом?",
-       "target": "Būl senıñ üiıñ be?",
+       "target": "Бұл сенің үйің бе?",
        "alternatives": [
-        "Būl üiıñ be?"
+        "Бұл үйің бе?"
        ]
       },
       {
        "id": "1-06-5",
        "ru": "Это книга?",
-       "target": "Būl kıtap pa?",
+       "target": "Бұл кітап па?",
        "alternatives": []
       }
      ]
     },
     {
      "id": "1-07",
-     "topic": "Отрицание: emes",
+     "topic": "Отрицание: емес",
      "sentences": [
       {
        "id": "1-07-1",
        "ru": "Я не студент.",
-       "target": "Men student emespın.",
+       "target": "Мен студент емеспін.",
        "alternatives": [
-        "Student emespın."
+        "Студент емеспін."
        ]
       },
       {
        "id": "1-07-2",
        "ru": "Ты не ребёнок.",
-       "target": "Sen bala emessıñ.",
+       "target": "Сен бала емессің.",
        "alternatives": [
-        "Bala emessıñ."
+        "Бала емессің."
        ]
       },
       {
        "id": "1-07-3",
        "ru": "Он не учитель.",
-       "target": "Ol mūğalım emes.",
+       "target": "Ол мұғалім емес.",
        "alternatives": []
       },
       {
        "id": "1-07-4",
        "ru": "Мы не русские.",
-       "target": "Bız orys emespız.",
+       "target": "Біз орыс емеспіз.",
        "alternatives": [
-        "Orys emespız."
+        "Орыс емеспіз."
        ]
       },
       {
        "id": "1-07-5",
        "ru": "Это не моя книга.",
-       "target": "Būl menıñ kıtabym emes.",
+       "target": "Бұл менің кітабым емес.",
        "alternatives": [
-        "Būl kıtabym emes."
+        "Бұл кітабым емес."
        ]
       }
      ]
     },
     {
      "id": "1-08",
-     "topic": "Числа: ekı kıtap",
+     "topic": "Числа: екі кітап",
      "sentences": [
       {
        "id": "1-08-1",
        "ru": "У меня две книги.",
-       "target": "Mende ekı kıtap bar.",
+       "target": "Менде екі кітап бар.",
        "alternatives": [
-        "Menıñ ekı kıtabym bar."
+        "Менің екі кітабым бар."
        ]
       },
       {
        "id": "1-08-2",
        "ru": "У нас пять яблок.",
-       "target": "Bızde bes alma bar.",
+       "target": "Бізде бес алма бар.",
        "alternatives": [
-        "Bızdıñ bes almamyz bar."
+        "Біздің бес алмамыз бар."
        ]
       },
       {
        "id": "1-08-3",
        "ru": "Здесь семь домов.",
-       "target": "Mūnda jetı üi bar.",
+       "target": "Мұнда жеті үй бар.",
        "alternatives": [
-        "Būl jerde jetı üi bar."
+        "Бұл жерде жеті үй бар."
        ]
       },
       {
        "id": "1-08-4",
        "ru": "В классе десять студентов.",
-       "target": "Synypta on student bar.",
+       "target": "Сыныпта он студент бар.",
        "alternatives": []
       },
       {
        "id": "1-08-5",
        "ru": "Мне двадцать лет.",
-       "target": "Menıñ jasym jiyrmada.",
+       "target": "Менің жасым жиырмада.",
        "alternatives": [
-        "Men jiyrma jastamyn.",
-        "Jiyrma jastamyn."
+        "Мен жиырма жастамын.",
+        "Жиырма жастамын."
        ]
       }
      ]
     },
     {
      "id": "1-09",
-     "topic": "Qaida? Местный падеж -da, -de, -ta, -te",
+     "topic": "Қайда? Местный падеж -да, -де, -та, -те",
      "sentences": [
       {
        "id": "1-09-1",
        "ru": "Книга на столе.",
-       "target": "Kıtap üstelde.",
+       "target": "Кітап үстелде.",
        "alternatives": []
       },
       {
        "id": "1-09-2",
        "ru": "Мама дома.",
-       "target": "Anam üide.",
+       "target": "Анам үйде.",
        "alternatives": []
       },
       {
        "id": "1-09-3",
        "ru": "Папа на работе.",
-       "target": "Äkem jūmysta.",
+       "target": "Әкем жұмыста.",
        "alternatives": []
       },
       {
        "id": "1-09-4",
        "ru": "Дети в школе.",
-       "target": "Balalar mektepte.",
+       "target": "Балалар мектепте.",
        "alternatives": []
       },
       {
        "id": "1-09-5",
        "ru": "Магазин в городе.",
-       "target": "Düken qalada.",
+       "target": "Дүкен қалада.",
        "alternatives": []
       }
      ]
     },
     {
      "id": "1-10",
-     "topic": "Men üidemın: где я",
+     "topic": "Мен үйдемін: где я",
      "sentences": [
       {
        "id": "1-10-1",
        "ru": "Я дома.",
-       "target": "Men üidemın.",
+       "target": "Мен үйдемін.",
        "alternatives": [
-        "Üidemın."
+        "Үйдемін."
        ]
       },
       {
        "id": "1-10-2",
        "ru": "Ты в школе?",
-       "target": "Sen mekteptesıñ be?",
+       "target": "Сен мектептесің бе?",
        "alternatives": [
-        "Mekteptesıñ be?"
+        "Мектептесің бе?"
        ]
       },
       {
        "id": "1-10-3",
        "ru": "Он в магазине.",
-       "target": "Ol dükende.",
+       "target": "Ол дүкенде.",
        "alternatives": []
       },
       {
        "id": "1-10-4",
        "ru": "Мы в Алматы.",
-       "target": "Bız Almatydamyz.",
+       "target": "Біз Алматыдамыз.",
        "alternatives": [
-        "Almatydamyz."
+        "Алматыдамыз."
        ]
       },
       {
        "id": "1-10-5",
        "ru": "Вы в городе?",
-       "target": "Sız qaladasyz ba?",
+       "target": "Сіз қаладасыз ба?",
        "alternatives": [
-        "Qaladasyz ba?",
-        "Sender qaladasyñdar ma?",
-        "Qaladasyñdar ma?",
-        "Sızder qaladasyzdar ma?",
-        "Qaladasyzdar ma?"
+        "Қаладасыз ба?",
+        "Сендер қаладасыңдар ма?",
+        "Қаладасыңдар ма?",
+        "Сіздер қаладасыздар ма?",
+        "Қаладасыздар ма?"
        ]
       }
      ]
@@ -458,481 +458,481 @@
    "blocks": [
     {
      "id": "2-01",
-     "topic": "Baramyn, barasyñ, barady: настоящее-будущее время",
+     "topic": "Барамын, барасың, барады: настоящее-будущее время",
      "sentences": [
       {
        "id": "2-01-1",
        "ru": "Я живу в Алматы.",
-       "target": "Men Almatyda tūramyn.",
+       "target": "Мен Алматыда тұрамын.",
        "alternatives": [
-        "Almatyda tūramyn."
+        "Алматыда тұрамын."
        ]
       },
       {
        "id": "2-01-2",
        "ru": "Ты хорошо пишешь.",
-       "target": "Sen jaqsy jazasyñ.",
+       "target": "Сен жақсы жазасың.",
        "alternatives": [
-        "Jaqsy jazasyñ."
+        "Жақсы жазасың."
        ]
       },
       {
        "id": "2-01-3",
        "ru": "Он работает в банке.",
-       "target": "Ol bankte jūmys ısteidı.",
+       "target": "Ол банкте жұмыс істейді.",
        "alternatives": []
       },
       {
        "id": "2-01-4",
        "ru": "Мы говорим по-казахски.",
-       "target": "Bız qazaqşa söileimız.",
+       "target": "Біз қазақша сөйлейміз.",
        "alternatives": [
-        "Qazaqşa söileimız."
+        "Қазақша сөйлейміз."
        ]
       },
       {
        "id": "2-01-5",
        "ru": "Вы много читаете.",
-       "target": "Sız köp oqisyz.",
+       "target": "Сіз көп оқисыз.",
        "alternatives": [
-        "Köp oqisyz.",
-        "Sender köp oqisyñdar.",
-        "Köp oqisyñdar.",
-        "Sızder köp oqisyzdar.",
-        "Köp oqisyzdar."
+        "Көп оқисыз.",
+        "Сендер көп оқисыңдар.",
+        "Көп оқисыңдар.",
+        "Сіздер көп оқисыздар.",
+        "Көп оқисыздар."
        ]
       }
      ]
     },
     {
      "id": "2-02",
-     "topic": "Отрицание: barmaimyn, ışpeimın",
+     "topic": "Отрицание: бармаймын, ішпеймін",
      "sentences": [
       {
        "id": "2-02-1",
        "ru": "Я не пью кофе.",
-       "target": "Men kofe ışpeimın.",
+       "target": "Мен кофе ішпеймін.",
        "alternatives": [
-        "Kofe ışpeimın."
+        "Кофе ішпеймін."
        ]
       },
       {
        "id": "2-02-2",
        "ru": "Я не говорю по-английски.",
-       "target": "Men ağylşynşa söilemeimın.",
+       "target": "Мен ағылшынша сөйлемеймін.",
        "alternatives": [
-        "Ağylşynşa söilemeimın."
+        "Ағылшынша сөйлемеймін."
        ]
       },
       {
        "id": "2-02-3",
        "ru": "Он не работает.",
-       "target": "Ol jūmys ıstemeidı.",
+       "target": "Ол жұмыс істемейді.",
        "alternatives": []
       },
       {
        "id": "2-02-4",
        "ru": "Она не живёт здесь.",
-       "target": "Ol mūnda tūrmaidy.",
+       "target": "Ол мұнда тұрмайды.",
        "alternatives": [
-        "Ol būl jerde tūrmaidy."
+        "Ол бұл жерде тұрмайды."
        ]
       },
       {
        "id": "2-02-5",
        "ru": "Мы не едим мясо.",
-       "target": "Bız et jemeimız.",
+       "target": "Біз ет жемейміз.",
        "alternatives": [
-        "Et jemeimız."
+        "Ет жемейміз."
        ]
       }
      ]
     },
     {
      "id": "2-03",
-     "topic": "Qaida? Дательный падеж -ğa, -ge, -qa, -ke",
+     "topic": "Қайда? Дательный падеж -ға, -ге, -қа, -ке",
      "sentences": [
       {
        "id": "2-03-1",
        "ru": "Я хожу в школу.",
-       "target": "Men mektepke baramyn.",
+       "target": "Мен мектепке барамын.",
        "alternatives": [
-        "Mektepke baramyn."
+        "Мектепке барамын."
        ]
       },
       {
        "id": "2-03-2",
        "ru": "Ты пойдёшь домой?",
-       "target": "Sen üige barasyñ ba?",
+       "target": "Сен үйге барасың ба?",
        "alternatives": [
-        "Üige barasyñ ba?"
+        "Үйге барасың ба?"
        ]
       },
       {
        "id": "2-03-3",
        "ru": "Он поедет в горы.",
-       "target": "Ol tauğa barady.",
+       "target": "Ол тауға барады.",
        "alternatives": [
-        "Ol taularğa barady."
+        "Ол тауларға барады."
        ]
       },
       {
        "id": "2-03-4",
        "ru": "Мы ходим на работу.",
-       "target": "Bız jūmysqa baramyz.",
+       "target": "Біз жұмысқа барамыз.",
        "alternatives": [
-        "Jūmysqa baramyz."
+        "Жұмысқа барамыз."
        ]
       },
       {
        "id": "2-03-5",
        "ru": "Они поедут в город.",
-       "target": "Olar qalağa barady.",
+       "target": "Олар қалаға барады.",
        "alternatives": []
       }
      ]
     },
     {
      "id": "2-04",
-     "topic": "Qaidan? Исходный падеж -dan, -den, -tan, -ten, -nan, -nen",
+     "topic": "Қайдан? Исходный падеж -дан, -ден, -тан, -тен, -нан, -нен",
      "sentences": [
       {
        "id": "2-04-1",
        "ru": "Я из Алматы.",
-       "target": "Men Almatydanmyn.",
+       "target": "Мен Алматыданмын.",
        "alternatives": [
-        "Almatydanmyn."
+        "Алматыданмын."
        ]
       },
       {
        "id": "2-04-2",
        "ru": "Ты из России?",
-       "target": "Sen Reseidensıñ be?",
+       "target": "Сен Ресейденсің бе?",
        "alternatives": [
-        "Reseidensıñ be?"
+        "Ресейденсің бе?"
        ]
       },
       {
        "id": "2-04-3",
        "ru": "Он из Шымкента.",
-       "target": "Ol Şymkentten.",
+       "target": "Ол Шымкенттен.",
        "alternatives": []
       },
       {
        "id": "2-04-4",
        "ru": "Мама приходит из магазина.",
-       "target": "Anam dükennen keledı.",
+       "target": "Анам дүкеннен келеді.",
        "alternatives": []
       },
       {
        "id": "2-04-5",
        "ru": "Папа приходит с работы.",
-       "target": "Äkem jūmystan keledı.",
+       "target": "Әкем жұмыстан келеді.",
        "alternatives": []
       }
      ]
     },
     {
      "id": "2-05",
-     "topic": "Neni? Винительный падеж -ny, -nı, -dy, -dı, -ty, -tı",
+     "topic": "Нени? Винительный падеж -ны, -ні, -ды, -ді, -ты, -ті",
      "sentences": [
       {
        "id": "2-05-1",
        "ru": "Я знаю этого человека.",
-       "target": "Men būl adamdy bılemın.",
+       "target": "Мен бұл адамды білемін.",
        "alternatives": [
-        "Būl adamdy bılemın."
+        "Бұл адамды білемін."
        ]
       },
       {
        "id": "2-05-2",
        "ru": "Ты видишь эту гору?",
-       "target": "Sen būl taudy köresıñ be?",
+       "target": "Сен бұл тауды көресің бе?",
        "alternatives": [
-        "Būl taudy köresıñ be?"
+        "Бұл тауды көресің бе?"
        ]
       },
       {
        "id": "2-05-3",
        "ru": "Я беру твою ручку.",
-       "target": "Men senıñ qalamyñdy alamyn.",
+       "target": "Мен сенің қаламыңды аламын.",
        "alternatives": [
-        "Senıñ qalamyñdy alamyn.",
-        "Qalamyñdy alamyn."
+        "Сенің қаламыңды аламын.",
+        "Қаламыңды аламын."
        ]
       },
       {
        "id": "2-05-4",
        "ru": "Мы знаем этот город.",
-       "target": "Bız būl qalany bılemız.",
+       "target": "Біз бұл қаланы білеміз.",
        "alternatives": [
-        "Būl qalany bılemız."
+        "Бұл қаланы білеміз."
        ]
       },
       {
        "id": "2-05-5",
        "ru": "Я его не знаю.",
-       "target": "Men ony bılmeimın.",
+       "target": "Мен оны білмеймін.",
        "alternatives": [
-        "Ony bılmeimın."
+        "Оны білмеймін."
        ]
       }
      ]
     },
     {
      "id": "2-06",
-     "topic": "Keşe: прошедшее время -dy, -dı, -ty, -tı",
+     "topic": "Кеше: прошедшее время -ды, -ді, -ты, -ті",
      "sentences": [
       {
        "id": "2-06-1",
        "ru": "Вчера я ходил в школу.",
-       "target": "Keşe men mektepke bardym.",
+       "target": "Кеше мен мектепке бардым.",
        "alternatives": [
-        "Men keşe mektepke bardym.",
-        "Keşe mektepke bardym."
+        "Мен кеше мектепке бардым.",
+        "Кеше мектепке бардым."
        ]
       },
       {
        "id": "2-06-2",
        "ru": "Ты вчера работал?",
-       "target": "Sen keşe jūmys ıstedıñ be?",
+       "target": "Сен кеше жұмыс істедің бе?",
        "alternatives": [
-        "Keşe sen jūmys ıstedıñ be?",
-        "Keşe jūmys ıstedıñ be?"
+        "Кеше сен жұмыс істедің бе?",
+        "Кеше жұмыс істедің бе?"
        ]
       },
       {
        "id": "2-06-3",
        "ru": "Он пришёл домой.",
-       "target": "Ol üige keldı.",
+       "target": "Ол үйге келді.",
        "alternatives": []
       },
       {
        "id": "2-06-4",
        "ru": "Мы посмотрели фильм.",
-       "target": "Bız kino kördık.",
+       "target": "Біз кино көрдік.",
        "alternatives": [
-        "Kino kördık.",
-        "Bız film kördık.",
-        "Film kördık."
+        "Кино көрдік.",
+        "Біз фильм көрдік.",
+        "Фильм көрдік."
        ]
       },
       {
        "id": "2-06-5",
        "ru": "Вы купили хлеб?",
-       "target": "Sız nan aldyñyz ba?",
+       "target": "Сіз нан алдыңыз ба?",
        "alternatives": [
-        "Nan aldyñyz ba?",
-        "Sender nan aldyñdar ma?",
-        "Nan aldyñdar ma?",
-        "Sızder nan aldyñyzdar ma?",
-        "Nan aldyñyzdar ma?"
+        "Нан алдыңыз ба?",
+        "Сендер нан алдыңдар ма?",
+        "Нан алдыңдар ма?",
+        "Сіздер нан алдыңыздар ма?",
+        "Нан алдыңыздар ма?"
        ]
       }
      ]
     },
     {
      "id": "2-07",
-     "topic": "Kerek: нужно",
+     "topic": "Керек: нужно",
      "sentences": [
       {
        "id": "2-07-1",
        "ru": "Мне нужна вода.",
-       "target": "Mağan su kerek.",
+       "target": "Маған су керек.",
        "alternatives": []
       },
       {
        "id": "2-07-2",
        "ru": "Мне нужно работать.",
-       "target": "Mağan jūmys ısteu kerek.",
+       "target": "Маған жұмыс істеу керек.",
        "alternatives": [
-        "Menıñ jūmys ısteuım kerek.",
-        "Men jūmys ısteuım kerek.",
-        "Jūmys ısteuım kerek."
+        "Менің жұмыс істеуім керек.",
+        "Мен жұмыс істеуім керек.",
+        "Жұмыс істеуім керек."
        ]
       },
       {
        "id": "2-07-3",
        "ru": "Тебе нужно читать.",
-       "target": "Sağan oqu kerek.",
+       "target": "Саған оқу керек.",
        "alternatives": [
-        "Senıñ oquyñ kerek.",
-        "Sen oquyñ kerek.",
-        "Oquyñ kerek."
+        "Сенің оқуың керек.",
+        "Сен оқуың керек.",
+        "Оқуың керек."
        ]
       },
       {
        "id": "2-07-4",
        "ru": "Нам нужно идти в школу.",
-       "target": "Bızge mektepke baru kerek.",
+       "target": "Бізге мектепке бару керек.",
        "alternatives": [
-        "Bızdıñ mektepke baruymyz kerek.",
-        "Bız mektepke baruymyz kerek.",
-        "Mektepke baruymyz kerek."
+        "Біздің мектепке баруымыз керек.",
+        "Біз мектепке баруымыз керек.",
+        "Мектепке баруымыз керек."
        ]
       },
       {
        "id": "2-07-5",
        "ru": "Нужно купить хлеб.",
-       "target": "Nan satyp alu kerek.",
+       "target": "Нан сатып алу керек.",
        "alternatives": [
-        "Nan alu kerek."
+        "Нан алу керек."
        ]
       }
      ]
     },
     {
      "id": "2-08",
-     "topic": "Barğym keledı: хочется",
+     "topic": "Барғым келеді: хочется",
      "sentences": [
       {
        "id": "2-08-1",
        "ru": "Я хочу домой.",
-       "target": "Menıñ üige barğym keledı.",
+       "target": "Менің үйге барғым келеді.",
        "alternatives": [
-        "Men üige barğym keledı.",
-        "Üige barğym keledı.",
-        "Menıñ üige qaitqym keledı.",
-        "Men üige qaitqym keledı.",
-        "Üige qaitqym keledı."
+        "Мен үйге барғым келеді.",
+        "Үйге барғым келеді.",
+        "Менің үйге қайтқым келеді.",
+        "Мен үйге қайтқым келеді.",
+        "Үйге қайтқым келеді."
        ]
       },
       {
        "id": "2-08-2",
        "ru": "Я хочу есть.",
-       "target": "Menıñ tamaq jegım keledı.",
+       "target": "Менің тамақ жегім келеді.",
        "alternatives": [
-        "Men tamaq jegım keledı.",
-        "Tamaq jegım keledı.",
-        "Jegım keledı.",
-        "Menıñ tamaq ışkım keledı.",
-        "Men tamaq ışkım keledı.",
-        "Tamaq ışkım keledı."
+        "Мен тамақ жегім келеді.",
+        "Тамақ жегім келеді.",
+        "Жегім келеді.",
+        "Менің тамақ ішкім келеді.",
+        "Мен тамақ ішкім келеді.",
+        "Тамақ ішкім келеді."
        ]
       },
       {
        "id": "2-08-3",
        "ru": "Ты хочешь пить?",
-       "target": "Senıñ su ışkıñ kele me?",
+       "target": "Сенің су ішкің келе ме?",
        "alternatives": [
-        "Sen su ışkıñ kele me?",
-        "Su ışkıñ kele me?",
-        "Işkıñ kele me?"
+        "Сен су ішкің келе ме?",
+        "Су ішкің келе ме?",
+        "Ішкің келе ме?"
        ]
       },
       {
        "id": "2-08-4",
        "ru": "Он хочет спать.",
-       "target": "Onyñ ūiyqtağysy keledı.",
+       "target": "Оның ұйықтағысы келеді.",
        "alternatives": []
       },
       {
        "id": "2-08-5",
        "ru": "Мы хотим жить в Алматы.",
-       "target": "Bızdıñ Almatyda tūrğymyz keledı.",
+       "target": "Біздің Алматыда тұрғымыз келеді.",
        "alternatives": [
-        "Bız Almatyda tūrğymyz keledı.",
-        "Almatyda tūrğymyz keledı."
+        "Біз Алматыда тұрғымыз келеді.",
+        "Алматыда тұрғымыз келеді."
        ]
       }
      ]
     },
     {
      "id": "2-09",
-     "topic": "Qalaimyn: хочу что-то",
+     "topic": "Қалаймын: хочу что-то",
      "sentences": [
       {
        "id": "2-09-1",
        "ru": "Я хочу чай.",
-       "target": "Men şai qalaimyn.",
+       "target": "Мен шай қалаймын.",
        "alternatives": [
-        "Şai qalaimyn."
+        "Шай қалаймын."
        ]
       },
       {
        "id": "2-09-2",
        "ru": "Что ты хочешь?",
-       "target": "Sen ne qalaisyñ?",
+       "target": "Сен не қалайсың?",
        "alternatives": [
-        "Ne qalaisyñ?"
+        "Не қалайсың?"
        ]
       },
       {
        "id": "2-09-3",
        "ru": "Он хочет новую машину.",
-       "target": "Ol jaña kölık qalaidy.",
+       "target": "Ол жаңа көлік қалайды.",
        "alternatives": [
-        "Ol jaña maşina qalaidy."
+        "Ол жаңа машина қалайды."
        ]
       },
       {
        "id": "2-09-4",
        "ru": "Мы хотим кофе.",
-       "target": "Bız kofe qalaimyz.",
+       "target": "Біз кофе қалаймыз.",
        "alternatives": [
-        "Kofe qalaimyz."
+        "Кофе қалаймыз."
        ]
       },
       {
        "id": "2-09-5",
        "ru": "Вы хотите чаю?",
-       "target": "Sız şai qalaisyz ba?",
+       "target": "Сіз шай қалайсыз ба?",
        "alternatives": [
-        "Şai qalaisyz ba?",
-        "Sender şai qalaisyñdar ma?",
-        "Şai qalaisyñdar ma?",
-        "Sızder şai qalaisyzdar ma?",
-        "Şai qalaisyzdar ma?"
+        "Шай қалайсыз ба?",
+        "Сендер шай қалайсыңдар ма?",
+        "Шай қалайсыңдар ма?",
+        "Сіздер шай қалайсыздар ма?",
+        "Шай қалайсыздар ма?"
        ]
       }
      ]
     },
     {
      "id": "2-10",
-     "topic": "Keşe, bügın, erteñ",
+     "topic": "Кеше, бүгін, ертең",
      "sentences": [
       {
        "id": "2-10-1",
        "ru": "Вчера он написал письмо.",
-       "target": "Keşe ol hat jazdy.",
+       "target": "Кеше ол хат жазды.",
        "alternatives": [
-        "Ol keşe hat jazdy."
+        "Ол кеше хат жазды."
        ]
       },
       {
        "id": "2-10-2",
        "ru": "Мы вчера ели плов.",
-       "target": "Bız keşe palau jedık.",
+       "target": "Біз кеше палау жедік.",
        "alternatives": [
-        "Keşe bız palau jedık.",
-        "Keşe palau jedık."
+        "Кеше біз палау жедік.",
+        "Кеше палау жедік."
        ]
       },
       {
        "id": "2-10-3",
        "ru": "Сегодня я работаю дома.",
-       "target": "Bügın men üide jūmys ısteimın.",
+       "target": "Бүгін мен үйде жұмыс істеймін.",
        "alternatives": [
-        "Men bügın üide jūmys ısteimın.",
-        "Bügın üide jūmys ısteimın."
+        "Мен бүгін үйде жұмыс істеймін.",
+        "Бүгін үйде жұмыс істеймін."
        ]
       },
       {
        "id": "2-10-4",
        "ru": "Завтра я пойду в магазин.",
-       "target": "Erteñ men dükenge baramyn.",
+       "target": "Ертең мен дүкенге барамын.",
        "alternatives": [
-        "Men erteñ dükenge baramyn.",
-        "Erteñ dükenge baramyn."
+        "Мен ертең дүкенге барамын.",
+        "Ертең дүкенге барамын."
        ]
       },
       {
        "id": "2-10-5",
        "ru": "Ты завтра придёшь?",
-       "target": "Sen erteñ kelesıñ be?",
+       "target": "Сен ертең келесің бе?",
        "alternatives": [
-        "Erteñ sen kelesıñ be?",
-        "Erteñ kelesıñ be?"
+        "Ертең сен келесің бе?",
+        "Ертең келесің бе?"
        ]
       }
      ]
